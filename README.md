@@ -1,6 +1,16 @@
-# MerkatoHub
+# MerkatoHub: Ethiopian Multi-Vendor Marketplace
 
-A multi-vendor e-commerce marketplace for Ethiopia. Customers buy from many sellers in one checkout and pay in birr with Chapa. Sellers manage their own products and orders. Admins approve sellers. The storefront supports English, Amharic and Afaan Oromoo, in light and dark mode.
+> An online marketplace where many sellers sell on one platform, and customers buy from several of them in a single checkout, paying in Ethiopian birr (ETB) with Chapa.
+
+**Why "Merkato"?** Merkato (መርካቶ) is the huge open-air market in Addis Ababa, where thousands of independent traders sell side by side. MerkatoHub brings that idea online.
+
+**In short:**
+- Customers browse, search, and check out across several sellers at once
+- Sellers apply, get approved by an admin, then manage their own products and orders
+- Admins approve sellers and manage categories
+- Available in English, Amharic and Afaan Oromoo, with light and dark mode
+
+Built with React, Express, TypeScript, PostgreSQL (Prisma) and Tailwind CSS.
 
 ## Features
 
