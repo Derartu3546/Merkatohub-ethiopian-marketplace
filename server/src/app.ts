@@ -21,6 +21,8 @@ import sellerOrderRoutes from "./modules/seller-orders.routes.js"
 import uploadRoutes from "./modules/uploads.routes.js";
 
 const app = express();
+// Behind Render and Vercel the real client IP comes from X-Forwarded-For.
+app.set("trust proxy", Number(process.env.TRUST_PROXY ?? 0));
 
 app.disable("x-powered-by");
 
